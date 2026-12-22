@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="8dp" android:fitsSystemWindows="true">
+
+    <androidx.camera.view.PreviewView android:id="@+id/preview"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="3" />
+
+    <TextView android:id="@+id/status" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Bereit." android:padding="4dp" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <CheckBox android:id="@+id/cbOcr" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:text="Nummer" android:checked="true" />
+        <CheckBox android:id="@+id/cbBar" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:text="Barcode" />
+        <CheckBox android:id="@+id/cbQr" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:text="QR" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnGo" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:text="Start" />
+        <Button android:id="@+id/btnCsv" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:text="CSV" />
+        <Button android:id="@+id/btnClr" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:text="Leeren" />
+    </LinearLayout>
+
+    <EditText android:id="@+id/startList" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:minLines="2" android:maxLines="3"
+        android:gravity="top" android:hint="Startliste (optional): 101 102 103 …" />
+
+    <ListView android:id="@+id/list" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="3" />
+</LinearLayout>
